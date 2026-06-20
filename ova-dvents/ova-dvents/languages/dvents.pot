@@ -1,0 +1,927 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Dvents\n"
+"POT-Creation-Date: 2017-07-07 10:19+0700\n"
+"PO-Revision-Date: 2017-07-07 10:19+0700\n"
+"Last-Translator: \n"
+"Language-Team: ovatheme <ovatheme@gmail.com>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.8.5\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_x;esc_html__;esc_html_e;esc_html_x;esc_url;"
+"esc_attr\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: 404.php:9
+msgid "Sorry, the page could not be found!"
+msgstr ""
+
+#: 404.php:10
+msgid ""
+"The page you are looking for is not available or might have been removed. "
+"Please try search or"
+msgstr ""
+
+#: 404.php:10
+msgid "go to home page"
+msgstr ""
+
+#: comments.php:10
+msgid "COMMENTS"
+msgstr ""
+
+#: comments.php:22
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:23
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: comments.php:24
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: comments.php:29
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:39
+msgid "Leave a comment"
+msgstr ""
+
+#: comments.php:44
+msgid "Name"
+msgstr ""
+
+#: comments.php:47
+msgid "Email"
+msgstr ""
+
+#: comments.php:50
+msgid "Website"
+msgstr ""
+
+#: comments.php:58
+msgid "Your Comment ..."
+msgstr ""
+
+#: comments.php:63
+msgid "send  comment"
+msgstr ""
+
+#: content/content-event.php:99
+msgid "to"
+msgstr ""
+
+#: content/content-none.php:3
+msgid "Nothing Found"
+msgstr ""
+
+#: content/content-none.php:9
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: content/content-none.php:13
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: content/content-none.php:18
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: content/define_blocks_content.php:115
+msgid "Read more"
+msgstr ""
+
+#: content/define_blocks_content.php:122
+msgid " 0 comment"
+msgstr ""
+
+#: content/define_blocks_content.php:123
+msgid " 1 comment"
+msgstr ""
+
+#: content/define_blocks_content.php:136
+msgid "Share Post: "
+msgstr ""
+
+#: content/define_blocks_content.php:232
+msgid "&nbsp;(Edit)"
+msgstr ""
+
+#: content/define_blocks_content.php:235
+msgid "reply"
+msgstr ""
+
+#: content/define_blocks_content.php:245
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: extend/active_plugins.php:60
+msgid "Contact Form 7"
+msgstr ""
+
+#: extend/active_plugins.php:65
+msgid "Widget importer exporter"
+msgstr ""
+
+#: extend/active_plugins.php:70
+msgid "Metabox"
+msgstr ""
+
+#: extend/active_plugins.php:75
+msgid "One click demo import"
+msgstr ""
+
+#: extend/active_plugins.php:80
+msgid "OvaTheme dvents"
+msgstr ""
+
+#: extend/active_plugins.php:86
+msgid "Visual Composer"
+msgstr ""
+
+#: extend/add_js_css.php:213 extend/add_js_css.php:214
+msgid "on"
+msgstr ""
+
+#: extend/breadcrumbs.php:11 extend/breadcrumbs.php:18
+msgid "Home"
+msgstr ""
+
+#: extend/breadcrumbs.php:13 extend/breadcrumbs.php:95
+msgid "Search results for"
+msgstr ""
+
+#: extend/breadcrumbs.php:50
+msgid "Archive by date"
+msgstr ""
+
+#: extend/breadcrumbs.php:53
+msgid "Archive by month"
+msgstr ""
+
+#: extend/breadcrumbs.php:55
+msgid "Archive by year"
+msgstr ""
+
+#: extend/breadcrumbs.php:97
+msgid "Archive by tag"
+msgstr ""
+
+#: extend/breadcrumbs.php:101
+msgid "Articles posted by"
+msgstr ""
+
+#: extend/breadcrumbs.php:103
+msgid "You got it Error 404 not Found"
+msgstr ""
+
+#: extend/customizer.php:13
+msgid "Typography setting"
+msgstr ""
+
+#: extend/customizer.php:33
+msgid "Body font"
+msgstr ""
+
+#: extend/customizer.php:56
+msgid "Heading font"
+msgstr ""
+
+#: extend/customizer.php:79
+msgid "Button font"
+msgstr ""
+
+#: extend/customizer.php:101
+msgid "Main color"
+msgstr ""
+
+#: extend/customizer.php:119
+msgid "Custom Font"
+msgstr ""
+
+#: extend/customizer.php:120
+msgid ""
+"Step 1: Insert font-face in style.css file: Refer https://css-tricks.com/"
+"snippets/css/using-font-face/.  Step 2: Insert name-font here. For example: "
+"name-font1, name-font2. Step 3: Refresh customize page to display new font "
+"in dropdown font field."
+msgstr ""
+
+#: extend/customizer.php:167
+msgid "Logo"
+msgstr ""
+
+#: extend/customizer.php:184
+msgid "Logo dark"
+msgstr ""
+
+#: extend/customizer.php:243
+msgid "Global Layout for site"
+msgstr ""
+
+#: extend/customizer.php:246
+msgid "You can override Layout in config of Post/Page"
+msgstr ""
+
+#: extend/customizer.php:249 extend/metabox.php:283
+msgid "Right Sidebar"
+msgstr ""
+
+#: extend/customizer.php:250 extend/metabox.php:284
+msgid "Left Sidebar"
+msgstr ""
+
+#: extend/customizer.php:251 extend/metabox.php:285
+msgid "No Sidebar"
+msgstr ""
+
+#: extend/customizer.php:268 extend/metabox.php:293
+msgid "Width of site"
+msgstr ""
+
+#: extend/customizer.php:273 extend/metabox.php:300
+msgid "Wide"
+msgstr ""
+
+#: extend/customizer.php:274 extend/metabox.php:301
+msgid "Boxed"
+msgstr ""
+
+#: extend/customizer.php:291
+msgid "Sidebar column"
+msgstr ""
+
+#: extend/customizer.php:292 extend/customizer.php:319
+msgid "main column + sidebar column = 12 columns"
+msgstr ""
+
+#: extend/customizer.php:297
+msgid "1 column"
+msgstr ""
+
+#: extend/customizer.php:298
+msgid "2 columns"
+msgstr ""
+
+#: extend/customizer.php:299
+msgid "3 columns"
+msgstr ""
+
+#: extend/customizer.php:300
+msgid "4 columns"
+msgstr ""
+
+#: extend/customizer.php:301
+msgid "5 columns"
+msgstr ""
+
+#: extend/customizer.php:302 extend/customizer.php:329
+msgid "6 columns"
+msgstr ""
+
+#: extend/customizer.php:318
+msgid "Main column"
+msgstr ""
+
+#: extend/customizer.php:324
+msgid "11 columns"
+msgstr ""
+
+#: extend/customizer.php:325
+msgid "10 columns"
+msgstr ""
+
+#: extend/customizer.php:326
+msgid "9 columns"
+msgstr ""
+
+#: extend/customizer.php:327
+msgid "8 columns"
+msgstr ""
+
+#: extend/customizer.php:328
+msgid "7 columns"
+msgstr ""
+
+#: extend/metabox.php:26
+msgid "Show Page Heading"
+msgstr ""
+
+#: extend/metabox.php:36
+msgid "Show title of page"
+msgstr ""
+
+#: extend/metabox.php:37
+msgid "Allow display title of page"
+msgstr ""
+
+#: extend/metabox.php:42 extend/metabox.php:85
+msgid "Yes"
+msgstr ""
+
+#: extend/metabox.php:43 extend/metabox.php:86
+msgid "No"
+msgstr ""
+
+#: extend/metabox.php:54
+msgid "Post Settings"
+msgstr ""
+
+#: extend/metabox.php:63
+msgid "Link audio or video"
+msgstr ""
+
+#: extend/metabox.php:64
+msgid "Insert link audio or video use for video/audio post-format"
+msgstr ""
+
+#: extend/metabox.php:72
+msgid "Gallery image"
+msgstr ""
+
+#: extend/metabox.php:73
+msgid "image in gallery post format"
+msgstr ""
+
+#: extend/metabox.php:80
+msgid "Featured"
+msgstr ""
+
+#: extend/metabox.php:81
+msgid "Post featured"
+msgstr ""
+
+#: extend/metabox.php:96
+msgid "Gallery attribute"
+msgstr ""
+
+#: extend/metabox.php:104 extend/metabox.php:150 extend/metabox.php:198
+msgid "Order"
+msgstr ""
+
+#: extend/metabox.php:105
+msgid "Order in gallery"
+msgstr ""
+
+#: extend/metabox.php:116
+msgid "Event attribute"
+msgstr ""
+
+#: extend/metabox.php:124
+msgid "Featured Image v2"
+msgstr ""
+
+#: extend/metabox.php:130
+msgid "Start time"
+msgstr ""
+
+#: extend/metabox.php:137
+msgid "End time"
+msgstr ""
+
+#: extend/metabox.php:143
+msgid "Address"
+msgstr ""
+
+#: extend/metabox.php:151
+msgid "Order in event"
+msgstr ""
+
+#: extend/metabox.php:162
+msgid "Team attribute"
+msgstr ""
+
+#: extend/metabox.php:170
+msgid "Facebook"
+msgstr ""
+
+#: extend/metabox.php:177
+msgid "Twitter"
+msgstr ""
+
+#: extend/metabox.php:183
+msgid "Google plus"
+msgstr ""
+
+#: extend/metabox.php:190
+msgid "Instagram"
+msgstr ""
+
+#: extend/metabox.php:209
+msgid "Header Settings"
+msgstr ""
+
+#: extend/metabox.php:217
+msgid "Background Header"
+msgstr ""
+
+#: extend/metabox.php:223
+msgid "Header title"
+msgstr ""
+
+#: extend/metabox.php:229
+msgid "Show breadcrumbs"
+msgstr ""
+
+#: extend/metabox.php:234
+msgid "Show"
+msgstr ""
+
+#: extend/metabox.php:235
+msgid "Hide"
+msgstr ""
+
+#: extend/metabox.php:246
+msgid "General Settings"
+msgstr ""
+
+#: extend/metabox.php:254
+msgid "Header Version"
+msgstr ""
+
+#: extend/metabox.php:256 extend/metabox.php:267
+msgid "This value will override value in customizer"
+msgstr ""
+
+#: extend/metabox.php:265
+msgid "Footer Version"
+msgstr ""
+
+#: extend/metabox.php:276
+msgid "Main Layout"
+msgstr ""
+
+#: extend/metabox.php:277 extend/metabox.php:294
+msgid "This value will override value in theme customizer"
+msgstr ""
+
+#: extend/metabox.php:282 extend/metabox.php:299
+msgid "Global in customizer"
+msgstr ""
+
+#: extend/ova_walker_nav_menu.php:201
+msgid "Add a menu"
+msgstr ""
+
+#: extend/register_menu_widget.php:7
+msgid "Primary Menu"
+msgstr ""
+
+#: extend/register_menu_widget.php:8
+msgid "Full screen Menu"
+msgstr ""
+
+#: extend/register_menu_widget.php:9
+msgid "Menu mobile"
+msgstr ""
+
+#: extend/register_menu_widget.php:20 extend/register_menu_widget.php:22
+msgid "Main Sidebar"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:335
+msgid "Install Plugins"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:337
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:339
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:392
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:393
+#: framework/class-tgm-plugin-activation.php:912
+#: framework/class-tgm-plugin-activation.php:2618
+#: framework/class-tgm-plugin-activation.php:3665
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:394
+#: framework/class-tgm-plugin-activation.php:3244
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:395
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:397
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:399
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:401
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:403
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:1019
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:1019
+#: framework/class-tgm-plugin-activation.php:1022
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:1022
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:1206
+#: framework/class-tgm-plugin-activation.php:3033
+msgid "and"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2067
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2358
+msgid "Required"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2361
+msgid "Recommended"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2377
+msgid "WordPress Repository"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2380
+msgid "External Source"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2383
+msgid "Pre-Packaged"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2400
+msgid "Not Installed"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2404
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2406
+msgid "Active"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2412
+msgid "Required Update not Available"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2415
+msgid "Requires Update"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2418
+msgid "Update recommended"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2427
+#, php-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2567
+msgid "unknown"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2575
+msgid "Installed version:"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2583
+msgid "Minimum required version:"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2595
+msgid "Available version:"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2618
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2632
+msgid "Plugin"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2633
+msgid "Source"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2634
+msgid "Type"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2638
+msgid "Version"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2639
+msgid "Status"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2688
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2693
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2699
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2769
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2802
+msgid "Install"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2808
+msgid "Update"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2811
+msgid "Activate"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2842
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2844
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2885
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2887
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:2993
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3019
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3243
+msgid "Plugin activation failed."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3583
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3586
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3588
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3592
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3594
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3594
+#: framework/class-tgm-plugin-activation.php:3602
+msgid "Show Details"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3594
+#: framework/class-tgm-plugin-activation.php:3602
+msgid "Hide Details"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3595
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3597
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3600
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3602
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3603
+msgid "All installations have been completed."
+msgstr ""
+
+#: framework/class-tgm-plugin-activation.php:3605
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: framework/init.php:7 framework/init.php:26 framework/init.php:48
+#: framework/init.php:60
+msgid "default"
+msgstr ""
+
+#: framework/init.php:8 framework/init.php:27 framework/init.php:49
+#: framework/init.php:61
+msgid "version1"
+msgstr ""
+
+#: framework/init.php:9 framework/init.php:28
+msgid "version2"
+msgstr ""
+
+#: framework/init.php:10 framework/init.php:29
+msgid "version3"
+msgstr ""
+
+#: framework/init.php:11 framework/init.php:30
+msgid "version4"
+msgstr ""
+
+#: framework/init.php:12 framework/init.php:31
+msgid "version5"
+msgstr ""
+
+#: framework/init.php:13 framework/init.php:32
+msgid "version6"
+msgstr ""
+
+#: framework/init.php:14 framework/init.php:34
+msgid "version8"
+msgstr ""
+
+#: framework/init.php:15 framework/init.php:35
+msgid "version9"
+msgstr ""
+
+#: framework/init.php:25 framework/init.php:59
+msgid "Global in Customizer"
+msgstr ""
+
+#: framework/init.php:33
+msgid "version7"
+msgstr ""
+
+#: framework/init.php:485
+msgid "<div class=\"blog_pagination\"><ul class=\"pagination\">"
+msgstr ""
+
+#: framework/init.php:498 framework/init.php:511
+msgid "<li><span class=\"pagi_dots\">...</span></li>"
+msgstr ""
+
+#: framework/init.php:521
+msgid "</ul></div>"
+msgstr ""
+
+#: header/header-default.php:10
+msgid "Toggle navigation"
+msgstr ""
+
+#: header/header-version1.php:7 header/header-version2.php:7
+#: header/header-version3.php:7 header/header-version4.php:7
+#: header/header-version5.php:7 header/header-version6.php:7
+#: header/header-version7.php:7 header/header-version8.php:7
+#: header/header-version9.php:7
+msgid "Type to search"
+msgstr ""
+
+#: header/header-version1.php:9 header/header-version2.php:9
+#: header/header-version3.php:9 header/header-version4.php:9
+#: header/header-version5.php:9 header/header-version6.php:9
+#: header/header-version7.php:9 header/header-version8.php:9
+#: header/header-version9.php:9
+msgid "Begin typing your search above and press return to search."
+msgstr ""
+
+#: page.php:7 templates/blog_template.php:57 templates/event_template.php:63
+msgid "Sorry, no pages matched your criteria."
+msgstr ""
+
+#: search.php:6
+msgid "Search Results for: "
+msgstr ""
+
+#: templates/blog_template.php:37 templates/event_template.php:43
+msgid "<i class=\"fa fa-chevron-right\"></i>"
+msgstr ""
+
+#: templates/blog_template.php:38 templates/event_template.php:44
+msgid "<i class=\"fa fa-chevron-left\"></i>"
+msgstr ""
+
+#: templates/blog_template.php:44 templates/event_template.php:50
+msgid "Pages"
+msgstr ""
+
+#: templates/blog_template.php:47 templates/event_template.php:53
+msgid "<ul class=\"pagination\">"
+msgstr ""
+
+#: templates/blog_template.php:49 templates/event_template.php:55
+msgid "<li>"
+msgstr ""
+
+#: templates/blog_template.php:49 templates/event_template.php:55
+msgid "</li>"
+msgstr ""
+
+#: templates/blog_template.php:51 templates/event_template.php:57
+msgid "</ul>"
+msgstr ""
